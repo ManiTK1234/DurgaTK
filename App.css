@@ -1,0 +1,89 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+body{
+  background-image: url(darkbrown.jfif);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.ul,li{
+  display: inline;
+}
+ul{
+  margin-left: 800px;
+}
+.nav{
+  margin-top: -40px;
+}
+.App{
+  margin-left: 10px;
+}
+
+.App ul{
+  margin-left: 10px;
+}
+.container{
+   display: grid;
+    grid-template-columns: 2fr 2fr;
+    grid-area: 1/2;
+  text-align: center;
+    column-gap: 50px;
+    row-gap: 30px; 
+    margin-top: 80px;
+}
+.cof{
+ margin-top: -80px;
+}
+.about{
+  margin-top: 70px;
+}
+.contact{
+  color: wheat;
+  margin-top: 30px;
+}
+.flex{
+  background-color: chocolate;
+  height: 50px;
+  max-width: 1300px;
+  margin-top: 30px;
+  margin-left: -30px;
+}
+.Main{
+   display: grid;
+    grid-template-columns: 2fr 2fr 2fr;
+    grid-area: 1/2;
+  text-align: center;
+    column-gap: 50px;
+    row-gap: 30px; 
+    margin-top: 80px;
+}
+.flexx{
+  background-color: chocolate;
+  height: 120px;
+  max-width: 1300px;
+  margin-top: 30px;
+ margin-left: -900px;
+}
+
+.container {
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+}
+
+.left, .right {
+  width: 50%;
+}
+
+select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+}
+
+.right {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+}
